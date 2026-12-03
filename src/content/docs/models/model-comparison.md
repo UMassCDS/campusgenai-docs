@@ -6,7 +6,7 @@ description: Available AI models on campusGenAI, their strengths, and when to us
 campusGenAI gives you access to multiple AI models through a single interface. This page helps you choose the right one for your task.
 
 :::note
-Model availability varies by deployment. Not all models listed here may be available in your institution's instance. Check your model selector for what's currently available. This table reflects the current lineup as of Spring 2026 — models change frequently.
+Model availability varies by deployment. Not all models listed here may be available in your institution's instance. Check your model selector for what's currently available. This table reflects the current lineup as of December 2026 — models change frequently.
 :::
 
 ## Model comparison
@@ -15,19 +15,17 @@ Model availability varies by deployment. Not all models listed here may be avail
 
 | Model | Provider | Cost | Best for | Notes |
 |-------|----------|------|----------|-------|
-| GPT-5.2 | OpenAI | $$ | Advanced reasoning, long context, coding, vision | Top OpenAI option; supports web search and image generation |
-| GPT-5 | OpenAI | $$ | Next-gen reasoning, creativity, deep context | Supports web search and image generation |
-| GPT-5 Codex | OpenAI | $$ | Code generation, debugging, technical work | Built on GPT-5; specialized for software development |
-| GPT-5-mini | OpenAI | $ | Fast, lightweight tasks | Compact and efficient; supports web search and image generation |
-| GPT-4o | OpenAI | $$ | General-purpose tasks | Fast, versatile model for everyday use |
-| Claude 4.6 Opus | Anthropic | $$$ | Agentic coding, tool use, long-context reasoning, enterprise workflows | Most capable Claude model; use when quality matters most |
-| Claude 4.6 Sonnet | Anthropic | $$$ | Hybrid reasoning, agentic tasks, long-form analysis | Strong default for complex work; handles long context well |
-| Claude 4.5 Haiku | Anthropic | $ | Lightweight, fast chat and analysis | Fastest Claude option; cost-efficient |
-| DeepSeek V4 Pro | DeepSeek | $$ | Advanced reasoning, coding, math, technical work | DeepSeek's flagship model; open-weight, strong all-around technical performance |
-| DeepSeek-R1 | DeepSeek | $$ | Deep reasoning, math, technical code | Open-weight reasoning specialist |
-| LLaMA 3 70B Instruct | Meta | $$ | Instruction following | Open-weight model |
-| Mistral Large | Mistral | $ | Complex reasoning | Strong general-purpose reasoning |
-| Grok 3 | xAI | $$ | Reasoning across diverse tasks | Advanced reasoning model |
+| GPT-6.2 Sol | OpenAI | $$$ | Complex analysis, multi-step reasoning | OpenAI's flagship reasoning model; includes web search and image generation tools |
+| GPT-6.1 Terra | OpenAI | $$ | Long-context work, large documents and codebases | Includes web search and image generation tools |
+| GPT-5.3 Codex | OpenAI | $$ | Code generation, debugging, software development | Specialized coding model |
+| GPT-6 Luna | OpenAI | $ | Everyday work, quick research | Fast and cost-efficient; includes web search and image generation tools |
+| Claude 5.5 Opus | Anthropic | $$$ | Agentic coding, complex knowledge work | Most capable Claude option; includes web search and image generation tools |
+| Claude 5.5 Sonnet | Anthropic | $$ | Coding, reasoning, daily professional use | Strong default for complex work; includes web search and image generation tools |
+| Claude 5.5 Haiku | Anthropic | $ | Fast, efficient chat and analysis | Lightweight Claude option; includes web search and image generation tools |
+| DeepSeek V4 Pro | DeepSeek | $ | Advanced reasoning, coding, technical work | Open-weight flagship; includes web search and image generation tools |
+| Grok 4.6 | xAI | $$ | Fast reasoning across diverse tasks | |
+| LLaMA 4 Maverick | Meta | $ | Multimodal (text and images), 12 languages | Open-weight model |
+| Mistral Large 3 | Mistral | $ | General-purpose work, long-context comprehension | Open-weight Mixture-of-Experts model |
 
 **Cost:** $ = lower cost per token; $$$ = higher cost. Cheaper models are well-suited to quick lookups and lightweight tasks; pricier models are best reserved for work that needs their extra capability.
 
@@ -35,19 +33,21 @@ Model availability varies by deployment. Not all models listed here may be avail
 
 Use this as a starting point — the right model depends on your specific task and what's available in your deployment.
 
-**For most tasks:** GPT-5.2 is the top general-purpose option — strong across writing, Q&A, analysis, and brainstorming. GPT-5 and GPT-4o are also good defaults.
+**For most tasks:** Claude 5.5 Sonnet is a strong default across writing, Q&A, analysis, and brainstorming. GPT-6 Luna is a fast, lower-cost option for everyday work.
 
-**For quick, simple tasks:** GPT-5-mini and Claude 4.5 Haiku are both faster and lighter than their bigger siblings. Use them for short summaries, simple lookups, or anything that doesn't need deep reasoning.
+**For quick, simple tasks:** GPT-6 Luna and Claude 5.5 Haiku are faster and lighter than their bigger siblings. Use them for short summaries, simple lookups, or anything that doesn't need deep reasoning.
 
-**For long documents:** Claude 4.6 Sonnet handles large amounts of text reliably. If you're uploading a long report or policy document, try Sonnet first.
+**For long documents:** GPT-6.1 Terra is built for long-context work. If you're uploading a long report, policy document, or large codebase, try Terra first. Mistral Large 3 also handles long-context comprehension well at a lower cost.
 
-**For high-stakes or complex work:** Claude 4.6 Opus is the most capable Claude model — good for detailed analysis, nuanced writing, agentic workflows, and complex multi-step problems.
+**For high-stakes or complex work:** GPT-6.2 Sol and Claude 5.5 Opus are the most capable options — good for detailed analysis, nuanced writing, agentic workflows, and complex multi-step problems.
 
-**For code:** GPT-5 Codex is purpose-built for software tasks. DeepSeek V4 Pro and DeepSeek-R1 are both strong for code, math, and technical reasoning. Claude 4.6 Opus also handles agentic coding well.
+**For code:** GPT-5.3 Codex is purpose-built for software tasks. Claude 5.5 Opus handles agentic coding well, and DeepSeek V4 Pro is a strong lower-cost option for code and technical reasoning.
 
-**For image generation:** GPT-5.2, GPT-5, GPT-5-mini, and the Claude 4.6 family all support generating images via tool use — describe what you want and the model will create it.
+**For images as input:** LLaMA 4 Maverick is multimodal and works with both text and images, across 12 languages.
 
-**For other reasoning needs:** Mistral Large, Grok 3, and Meta LLaMA 3 70B Instruct are also available in some deployments for general reasoning and instruction-following tasks.
+**For image generation:** GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna, the Claude 5.5 family, and DeepSeek V4 Pro all support generating images via tool use — describe what you want and the model will create it.
+
+**For other reasoning needs:** Grok 4.6 offers fast reasoning across diverse tasks and is available in some deployments.
 
 **For nuanced writing and prose:** Claude models tend to produce well-structured, thoughtful writing. Good for drafting reports, proposals, or detailed analysis where tone and structure matter.
 
