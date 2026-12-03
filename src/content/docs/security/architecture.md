@@ -22,12 +22,13 @@ UMass does not use subscribing institution data for its own research, analytics,
 
 ## AI model providers — data use and training
 
-All AI models available through the campusGenAI platform are accessed exclusively through Amazon Web Services (AWS) Bedrock and Microsoft Azure AI Foundry. These are enterprise cloud AI services with published data protection practices:
+All AI models available through the campusGenAI platform are accessed exclusively through Amazon Web Services (AWS) Bedrock, Microsoft Azure AI Foundry, and, for Gemini models, Google Cloud. These are enterprise cloud AI services with published data protection practices:
 
 * **AWS Bedrock**: Per AWS's published data protection documentation, customer inputs and outputs processed through Amazon Bedrock are not used to train foundation models. AWS does not share customer data with third-party model providers. [(AWS Bedrock Data Protection)](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html)
 * **Microsoft Azure AI Foundry**: Per Microsoft's published documentation, customer data, prompts, and completions are not used to train generative AI foundation models, and Microsoft does not share customer logs or content with model providers. [(Azure AI Foundry Data Privacy)](https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy?tabs=azure-portal)
+* **Google Cloud (Gemini models)**: Per Google's published documentation, Google does not use customer data to train or fine-tune AI/ML models. [(Gemini Enterprise Agent Platform zero data retention)](https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/zero-data-retention)
 
-UMass Amherst's enterprise agreements with both AWS and Microsoft incorporate these data protection terms. These protections apply to all models currently offered through the platform, including models from OpenAI, Anthropic, Meta, and others as served through Bedrock and Azure AI Foundry.
+UMass Amherst's enterprise agreements with AWS and Microsoft incorporate these data protection terms. These protections apply to all models currently offered through the platform, including models from OpenAI, Anthropic, Meta, and others as served through Bedrock and Azure AI Foundry. Gemini models are served through Google Cloud, where availability varies by deployment.
 
 
 ## Data retention
