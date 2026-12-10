@@ -5,27 +5,66 @@ description: Create and use AI agents on campusGenAI — custom instructions, mo
 
 ## What are agents?
 
-Agents are AI assistants pre-configured with specific instructions, a chosen model, and optionally reference files. Instead of writing a detailed prompt every time you do a recurring task, you configure an agent once and reuse it.
+Agents are AI assistants pre-configured with specific instructions, a chosen model, and optionally tools, skills, and reference files. Instead of writing a detailed prompt every time you do a recurring task, you configure an agent once and reuse it.
 
 An agent configuration includes:
 
 - **Instructions**: How the agent should behave, what tone to use, what to include or exclude
 - **Model**: Which AI model the agent uses
+- **Tools** (optional): Capabilities from the Tool Library, such as file search, web search, or image generation
+- **Skills** (optional): Reusable sets of instructions for specific tasks
 - **Files** (optional): Reference documents the agent can draw from in every conversation
-- **Tools** (optional): Capabilities like web search or code execution, if enabled in your deployment
 
 ## Creating an agent
 
-1. Go to the **Agents** section in the platform sidebar
-2. Click **Create New Agent**
-3. Fill in the configuration:
-   - **Name** — something descriptive (e.g., "Grant Writing Assistant", "Board Report Generator")
-   - **Instructions** — detailed behavioral instructions (see below)
-   - **Model** — choose based on the task; see [Model Comparison](/models/model-comparison/)
-   - **Files** — upload any reference documents
-   - **Tools** — add Google search, image generation, Wolfram, etc.
-   - **MCPs** — add document generation capabilities and more
-4. Save and start a conversation with the agent
+1. Select **Agents** in the left sidebar. The agent builder opens with **Create New Agent** at the top.
+2. Fill in the basics:
+   - **Agent name** and **What this agent does**: something descriptive, such as "Grant Writing Assistant"
+   - **Model**: choose based on the task. See [Model Comparison](/models/model-comparison/).
+   - **Category**: where the agent appears in the Agent Center
+   - **Agent instructions**: how the agent should behave (see [Writing good instructions](#writing-good-instructions))
+3. Add **tools** and **skills** if the agent needs them (see below).
+4. Optionally, add a **support contact** name and email so people using a shared agent know who to ask.
+5. Select **Create**.
+6. To give the agent reference files, add them under **File context** after it's created.
+
+<img src="/platform/agents/agent-builder.png" alt="The agent builder panel with fields for name, model, category, instructions, tools, skills, file context, and support contact" width="300" />
+
+To reuse this setup as a starting point for other agents, turn on **Save as Template**.
+
+### Tools and the Tool Library
+
+Select **Add** next to **Tools** to open the **Tool Library**, then select the tools you want. They include:
+
+- **File Search**: turns uploaded files into a searchable knowledge base (see [Adding files](#adding-files))
+- **Artifacts**: shows output such as diagrams, web pages, and formatted documents in a side panel (see [Artifacts](#artifacts))
+- **Google**: searches the web for current information
+- **OpenAI Image Tools**: generates and edits images
+- **Wolfram** and **Calculator**: math and computation
+- **document-generator**: creates PDF, Word, and CSV files (see [Generating documents](#generating-documents))
+
+Use the categories on the left (**Native**, **Tools**, **MCP servers**, **Actions**) or the search box to find a tool. Available tools vary by deployment.
+
+![The Tool Library, listing Artifacts, File Search, document-generator, Google, OpenAI Image Tools, Wolfram, and Calculator](/platform/agents/tool-library.png)
+
+### Skills
+
+Skills are reusable sets of instructions for specific tasks, such as working with spreadsheets or producing a one-page brief. Under **Skills**, choose:
+
+- **Off**: the agent uses no skills.
+- **All**: the agent can use every available skill.
+- **Selected**: only the skills you pick. Select **Add skill** to choose them.
+
+### Adding files
+
+There are two ways to give an agent reference documents:
+
+- **File context**: the agent gets the full content of these files. Best for a few short documents, such as a style guide or a policy. You can add files only after the agent is created.
+- **File Search** (a tool in the Tool Library): the agent searches your files and retrieves only the most relevant passages. Best for large documents or many files.
+
+### Advanced settings
+
+Select **Advanced** at the bottom of the builder for more options. These include the maximum number of steps the agent can take, and ways to have it work with other agents: **Subagents** (beta), **Handoffs** (beta), and **Chain**.
 
 ## Writing good instructions
 
@@ -74,7 +113,7 @@ Supported output types:
 
 ### Enabling artifacts
 
-Artifacts are enabled per-agent, not globally. When creating or editing an agent, open the **Tools** menu (sliders icon) and enable **Artifacts** from the expanded options. Not all models render artifacts equally well — if output isn't rendering as expected, try a different model.
+Artifacts are enabled per agent, not globally. When creating or editing an agent, open the **Tool Library** and select **Artifacts**. Not all models render artifacts equally well. If output isn't rendering as expected, try a different model.
 
 ### Example use cases
 
@@ -113,7 +152,7 @@ Agents marked with a **registered badge** have been reviewed and endorsed — th
 
 Agents can produce downloadable files — PDFs, Word documents (.docx), and spreadsheets (.csv) — when configured with the appropriate MCP. This is useful for agents that generate recurring reports, formatted summaries, or structured data exports that users need to save or share outside the platform.
 
-To enable document generation for an agent, add the relevant MCP when configuring the agent's tools. See [MCP & External Tools](/skills/mcp-guides/) for setup details.
+To enable document generation, open the **Tool Library** and select **document-generator**. See [MCP & External Tools](/skills/mcp-guides/) for details.
 
 ---
 

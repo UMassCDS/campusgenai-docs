@@ -3,7 +3,7 @@ title: Billing & Budgets
 description: How KeyMaker API budgets and team chat balances are billed, how much to allocate, and what to do when funds run low.
 ---
 
-KeyMaker usage is billed monthly to the billing code your sponsor registered. Sponsors decide how their budget is split across team members, and for each member, how much goes to **API budget** versus **chat balance**. Those two behave very differently at billing time.
+KeyMaker usage is billed monthly to the billing code your sponsor registered. Sponsors decide how their budget is split across team members, and for each member, how much goes to **API budget** versus **chat balance**. Both are billed only for what's used, but a chat balance can't be moved back once it's funded.
 
 ## API budget vs. chat balance
 
@@ -11,12 +11,12 @@ KeyMaker usage is billed monthly to the billing code your sponsor registered. Sp
 | --- | --- | --- |
 | **Used for** | Programmatic access with your API key (Claude Code, Codex, scripts) | Chat in campusGenAI, using your team's wallet |
 | **What it is** | A spending cap | A one-time transfer of funds |
-| **What gets billed** | Only what's actually used, monthly | The **full amount** transferred, at month end, even if only partly spent |
+| **What gets billed** | Only what's actually used, monthly | Only what's actually used, monthly |
 | **Unspent funds** | Carry over | Stay with the member, who can keep using them |
 | **Can it be reversed?** | Sponsor can lower the cap | No — once transferred, it can't be moved back. [Contact us](/get-help/) if a transfer was made in error. |
 | **Adding more** | The Sponsor raises the cap | The Sponsor funds another transfer |
 
-**In practice:** allocating API budget is low-risk, because you only pay for what's used. Keep chat balances small and add more as needed.
+**In practice:** you only pay for what's used either way. The difference is flexibility: a sponsor can lower an API budget at any time, but funds put into a chat balance stay with that member and can't go back to the team's unallocated funds. Start chat balances small and add more as needed.
 
 A member doesn't need to use the API at all. If someone only needs more chat credit, a sponsor can give them a chat balance and little or no API budget. Joining a team currently issues an API key either way.
 
@@ -38,7 +38,7 @@ Every user has a default balance (shown as **Balance**) that covers chat in camp
 
 ### How much to allocate
 
-The best estimate comes from real usage. Have members run a representative piece of their workload on a [trial key](/keymaker/getting-started/#path-c-free-trial-key), then check what it cost.
+The best estimate comes from real usage. Have members run a representative piece of their workload on a [trial key](/keymaker/getting-started/#path-c--free-trial-key), then check what it cost.
 
 As a rough guide to monthly API spend:
 

@@ -15,10 +15,10 @@ KeyMaker recently moved from a pop-up window to a dedicated page, and the new pa
 
 The page is titled **TheKeyMaker Budget Management** and has two tabs:
 
-- **Trial Key**: select **Get Free Key** to get a short-term trial key. See [Path C](/keymaker/getting-started/#path-c-free-trial-key).
+- **Trial Key**: select **Get Free Key** to get a short-term trial key. See [Path C](/keymaker/getting-started/#path-c--free-trial-key).
 - **Sponsor Access**: two cards:
-  - **Join your Sponsor's team** → **Request to Join**. See [Path B](/keymaker/getting-started/#path-b-join-your-sponsors-team).
-  - **Register as a team Sponsor** → **Register as Sponsor**. See [Path A](/keymaker/getting-started/#path-a-register-as-a-team-sponsor).
+  - **Join your Sponsor's team** → **Request to Join**. See [Path B](/keymaker/getting-started/#path-b--join-your-sponsors-team).
+  - **Register as a team Sponsor** → **Register as Sponsor**. See [Path A](/keymaker/getting-started/#path-a--register-as-a-team-sponsor).
 
 If a join request is denied, a banner at the top of the **Sponsor Access** tab shows your Sponsor's reason, and you can resubmit.
 
@@ -39,8 +39,8 @@ If you belong to **more than one team**, the **Sponsor Access** tab shows **Your
 
 Use the buttons at the top right of the **Sponsor Access** tab:
 
-- **+ Join a Sponsor's Team**: request to join another team. See [Path B](/keymaker/getting-started/#path-b-join-your-sponsors-team).
-- **+ Register as a Sponsor**: request to sponsor a new team. This always requires approval. See [Path A](/keymaker/getting-started/#path-a-register-as-a-team-sponsor).
+- **+ Join a Sponsor's Team**: request to join another team. See [Path B](/keymaker/getting-started/#path-b--join-your-sponsors-team).
+- **+ Register as a Sponsor**: request to sponsor a new team. This always requires approval. See [Path A](/keymaker/getting-started/#path-a--register-as-a-team-sponsor).
 
 ## Member view
 
@@ -85,7 +85,7 @@ To fund a member:
 
 1. If you sponsor more than one team, select the team's card. Then open **Team Members**.
 2. By default, all of the team's budget is allocated to you. Select **Edit Budget** on your own row and lower it to free up funds. They appear as **Unallocated**.
-3. On the member's row, select **Fund API key** to set their API budget, or **Fund chat** to give them a chat balance. Read [Billing & budgets](/keymaker/billing/) first: the two are billed very differently.
+3. On the member's row, select **Fund API key** to set their API budget, or **Fund chat** to give them a chat balance. Read [Billing & budgets](/keymaker/billing/) first: a chat balance can't be moved back once it's funded.
 
 The member gets an email when their budget changes.
 

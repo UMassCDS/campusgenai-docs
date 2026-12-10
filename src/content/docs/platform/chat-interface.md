@@ -32,6 +32,14 @@ See [Model Comparison](/models/model-comparison/) for guidance on choosing betwe
 
 **Conversation context:** Each conversation has its own context window. If a conversation becomes very long, older messages may fall outside the model's context. For long-running projects, it's often better to start a new conversation with a fresh summary of where you are.
 
+## Projects
+
+Projects are private folders for organizing your conversations, such as by course, research project, or committee. They appear under **Projects** at the top of the left sidebar.
+
+- **Create a project:** select the **All projects** icon next to **Projects**, then **New project**.
+- **Start a chat in a project:** hover over the project in the sidebar and select the **New chat** icon. You can also open the project and select **New chat in** *project name*.
+- **Rename or delete a project:** select **⋯** next to the project, then **Edit project** or **Delete**.
+
 ## Bookmarks
 
 Bookmarks group related conversations by topic so you can find them later without scrolling through your full history.

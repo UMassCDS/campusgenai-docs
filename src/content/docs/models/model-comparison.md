@@ -15,19 +15,19 @@ Model availability varies by deployment. Not all models listed here may be avail
 
 | Model | Provider | Cost | Best for | Notes |
 |-------|----------|------|----------|-------|
-| GPT-6.2 Sol | OpenAI | $$$ | Complex analysis, multi-step reasoning | OpenAI's flagship reasoning model; includes web search and image generation tools |
-| GPT-6.1 Terra | OpenAI | $$ | Long-context work, large documents and codebases | Includes web search and image generation tools |
-| GPT-5.3 Codex | OpenAI | $$ | Code generation, debugging, software development | Specialized coding model |
-| GPT-6 Luna | OpenAI | $ | Everyday work, quick research | Fast and cost-efficient; includes web search and image generation tools |
-| Claude 5.5 Opus | Anthropic | $$$ | Agentic coding, complex knowledge work | Most capable Claude option; includes web search and image generation tools |
-| Claude 5.5 Sonnet | Anthropic | $$ | Coding, reasoning, daily professional use | Strong default for complex work; includes web search and image generation tools |
-| Claude 5.5 Haiku | Anthropic | $ | Fast, efficient chat and analysis | Lightweight Claude option; includes web search and image generation tools |
-| DeepSeek V4 Pro | DeepSeek | $ | Advanced reasoning, coding, technical work | Open-weight flagship; includes web search and image generation tools |
-| Grok 4.6 | xAI | $$ | Fast reasoning across diverse tasks | |
-| LLaMA 4 Maverick | Meta | $ | Multimodal (text and images), 12 languages | Open-weight model |
-| Mistral Large 3 | Mistral | $ | General-purpose work, long-context comprehension | Open-weight Mixture-of-Experts model |
+| GPT-6.2 Sol | OpenAI | ~20x | Complex analysis, multi-step reasoning | Advanced reasoning model; includes web search and image generation tools |
+| GPT-6.1 Terra | OpenAI | ~10x | Long-context work, large documents and codebases | Includes web search and image generation tools |
+| GPT-5.3 Codex | OpenAI | ~25x | Code generation, debugging, software development | Specialized coding model |
+| GPT-6 Luna | OpenAI | 1x | Everyday work, quick research | Fast and cost-efficient; includes web search and image generation tools |
+| Claude 5.5 Opus | Anthropic | ~40x | Agentic coding, complex knowledge work | Most capable Claude option; includes web search and image generation tools |
+| Claude 5.5 Sonnet | Anthropic | ~20x | Coding, reasoning, daily professional use | Strong default for complex work; includes web search and image generation tools |
+| Claude 5.5 Haiku | Anthropic | ~1x | Fast, efficient chat and analysis | Lightweight Claude option; includes web search and image generation tools |
+| DeepSeek V4 Pro | DeepSeek | ~10x | Advanced reasoning, coding, technical work | Open-weight flagship; includes web search and image generation tools |
+| Grok 4.6 | xAI | ~15x | Fast reasoning across diverse tasks | |
+| LLaMA 4 Maverick | Meta | ~2x | Multimodal (text and images), 12 languages | Open-weight model; retiring March 30, 2027 |
+| Mistral Large 3 | Mistral | ~3.5x | General-purpose work, long-context comprehension | Open-weight Mixture-of-Experts model |
 
-**Cost:** $ = lower cost per token; $$$ = higher cost. Cheaper models are well-suited to quick lookups and lightweight tasks; pricier models are best reserved for work that needs their extra capability.
+**Cost** shows roughly how much each model costs compared with GPT-6 Luna, the cheapest model on the platform (1x), for typical use. A ~10x model costs about 10 times as much as Luna for the same work. Cheaper models are well-suited to quick lookups and lightweight tasks; pricier models are best reserved for work that needs their extra capability. See [About these estimates](#about-these-estimates) for what can make real costs higher.
 
 ## How to choose
 
@@ -41,7 +41,7 @@ Use this as a starting point — the right model depends on your specific task a
 
 **For high-stakes or complex work:** GPT-6.2 Sol and Claude 5.5 Opus are the most capable options — good for detailed analysis, nuanced writing, agentic workflows, and complex multi-step problems.
 
-**For code:** GPT-5.3 Codex is purpose-built for software tasks. Claude 5.5 Opus handles agentic coding well, and DeepSeek V4 Pro is a strong lower-cost option for code and technical reasoning.
+**For code:** GPT-5.3 Codex is purpose-built for software tasks. Claude 5.5 Opus handles agentic coding well, and DeepSeek V4 Pro is also strong for code and technical reasoning.
 
 **For images as input:** LLaMA 4 Maverick is multimodal and works with both text and images, across 12 languages.
 
@@ -58,6 +58,16 @@ You can switch models at any point using the model selector. Note that switching
 ## Model access
 
 Model availability is controlled by your administrator. If a model isn't appearing in your selector that you'd like to use, contact your IT department.
+
+## About these estimates
+
+Cost figures are based on each model's price per token for a typical mix of input and output, and are meant for rough comparison. What you actually spend depends on how you use the model.
+
+**Long prompts cost more.** Several models charge higher rates once a prompt passes a certain length. This happens when you include long documents, large codebases or long conversation histories. Claude 5.5 Haiku costs about 5x for prompts over 100,000 tokens, and Grok 4.6 about 30x for prompts over 200,000 tokens. The GPT models also charge more for very long prompts, above 272,000 tokens.
+
+**Long responses cost more.** Most models charge more for the text they write than for the text you send. Work that produces long responses, such as code generation, drafting or detailed reports, will cost more than the figure suggests. This is especially true for GPT-5.3 Codex.
+
+**A cheaper model isn't always cheaper for the task.** Some models use more steps or more internal reasoning to finish the same job, so the total cost can differ from what the per-token price implies. For high-volume work, try a few requests on two models and compare the results before you commit.
 
 ---
 
