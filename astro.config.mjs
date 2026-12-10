@@ -59,7 +59,7 @@ export default defineConfig({
 					],
 				},
 				{
-					label: 'KeyMaker API',
+					label: 'KeyMaker',
 					items: [
 						{ label: 'Overview', slug: 'keymaker/overview' },
 						{ label: 'Getting Started', slug: 'keymaker/getting-started' },
